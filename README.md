@@ -9,7 +9,7 @@ reading from the commanded joint angles, a clipped CUSUM on the residual raises 
 between stopping and stepping down or up. The "physical" robot is simulated in NVIDIA Isaac Sim 5.1.0; **no real robot is
 in the loop**.
 
-- Raw data (1349 time series, 476 MB): Kaggle dataset, link to be added after the upload.
+- Raw data (1349 time series, 476 MB): <https://www.kaggle.com/datasets/mahmutkucukakyuz/quadruped-tof-drop-off-detection-isaac-sim>
 
 ## Reproduce the tables (CPU only)
 
