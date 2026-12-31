@@ -1,0 +1,33 @@
+# time series come from the Kaggle dataset
+data/P1_basamak_ts_*.csv
+# regenerated
+out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# robot description and CAD: not public
+urdf/
+usd/
+meshes/
+*.stl
+*.STL
+*.obj
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.urdf
+*.xacro
+*.step
+*.STEP
+*.stp
+*.f3z
+*.f3d
+*.3mf
+# recordings, backups, secrets
+*.mp4
+*.mov
+*yedek*
+kaggle.json
+.env

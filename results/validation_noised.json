@@ -1,0 +1,166 @@
+{
+ "n": 20,
+ "agree": 20,
+ "rows": [
+  {
+   "tag": "cnd_ev067",
+   "h": 11.3,
+   "pred": "indi",
+   "act": "indi",
+   "h_on": "13.4",
+   "h_off": 13.396009499999995
+  },
+  {
+   "tag": "cnd_ev079",
+   "h": 13.2,
+   "pred": "indi",
+   "act": "indi",
+   "h_on": "14.3",
+   "h_off": 14.284127100000015
+  },
+  {
+   "tag": "cnd_ev019",
+   "h": 13.9,
+   "pred": "indi",
+   "act": "indi",
+   "h_on": "13.9",
+   "h_off": 13.90017180000001
+  },
+  {
+   "tag": "cnd_ev032",
+   "h": 15.8,
+   "pred": "indi",
+   "act": "indi",
+   "h_on": "14.8",
+   "h_off": 14.835665099999995
+  },
+  {
+   "tag": "cnd_ev020",
+   "h": 18.1,
+   "pred": "indi",
+   "act": "indi",
+   "h_on": "16.9",
+   "h_off": 16.939994699999993
+  },
+  {
+   "tag": "cnd_ev008",
+   "h": 18.6,
+   "pred": "indi",
+   "act": "indi",
+   "h_on": "20.6",
+   "h_off": 20.620450200000004
+  },
+  {
+   "tag": "cnd_ev080",
+   "h": 22.2,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "23.5",
+   "h_off": 23.476427099999995
+  },
+  {
+   "tag": "cnd_ev045",
+   "h": 25.2,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "24.3",
+   "h_off": 24.291006300000003
+  },
+  {
+   "tag": "cnd_ev057",
+   "h": 32.5,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "31.7",
+   "h_off": 31.700707199999993
+  },
+  {
+   "tag": "cnd_ev117",
+   "h": 36.9,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "36.9",
+   "h_off": 36.856880399999994
+  },
+  {
+   "tag": "cnd_ev106",
+   "h": 39.2,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "41.0",
+   "h_off": 40.99765799999999
+  },
+  {
+   "tag": "cnd_ev070",
+   "h": 46.2,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "45.0",
+   "h_off": 45.0316635
+  },
+  {
+   "tag": "cnd_ev046",
+   "h": 56.4,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "55.4",
+   "h_off": 55.397749499999975
+  },
+  {
+   "tag": "cnd_ev083",
+   "h": 63.5,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "63.5",
+   "h_off": 63.52232850000002
+  },
+  {
+   "tag": "cnd_ev059",
+   "h": 72.3,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "69.6",
+   "h_off": 69.56803349999998
+  },
+  {
+   "tag": "cnd_ev047",
+   "h": 89.4,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "88.2",
+   "h_off": 88.18031969999998
+  },
+  {
+   "tag": "cnd_ev035",
+   "h": 94.7,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "96.6",
+   "h_off": 96.57642509999998
+  },
+  {
+   "tag": "cnd_ev060",
+   "h": 110.9,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "108.7",
+   "h_off": 108.7371309
+  },
+  {
+   "tag": "cnd_ev120",
+   "h": 121.0,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "124.5",
+   "h_off": 124.50899639999999
+  },
+  {
+   "tag": "cnd_ev108",
+   "h": 147.1,
+   "pred": "durdu",
+   "act": "durdu",
+   "h_on": "142.6",
+   "h_off": 142.61146349999999
+  }
+ ]
+}

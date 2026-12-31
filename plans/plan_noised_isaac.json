@@ -1,0 +1,50 @@
+[
+ {
+  "tag": "ndi_ev093",
+  "seed": 1093,
+  "event": 1,
+  "h_mm": 24.9,
+  "start_mm": 177.9,
+  "freeze_fi": null,
+  "split": "noised",
+  "sigma_mm": 5.93,
+  "bad_prob": 0.0433,
+  "delay_s": 0.08,
+  "pitch_err_deg": 2.2,
+  "src_tag": "ev093",
+  "noise_dist": 1,
+  "nf_noise": 2840
+ },
+ {
+  "tag": "ndi_ev083",
+  "seed": 1083,
+  "event": 1,
+  "h_mm": 63.5,
+  "start_mm": 143.9,
+  "freeze_fi": null,
+  "split": "noised",
+  "sigma_mm": 4.93,
+  "bad_prob": 0.0151,
+  "delay_s": 0.02,
+  "pitch_err_deg": -0.99,
+  "src_tag": "ev083",
+  "noise_dist": 1,
+  "nf_noise": 2840
+ },
+ {
+  "tag": "ndi_ev012",
+  "seed": 1012,
+  "event": 1,
+  "h_mm": 147.2,
+  "start_mm": 123.9,
+  "freeze_fi": null,
+  "split": "noised",
+  "sigma_mm": 7.97,
+  "bad_prob": 0.037,
+  "delay_s": 0.08,
+  "pitch_err_deg": -3.0,
+  "src_tag": "ev012",
+  "noise_dist": 1,
+  "nf_noise": 2840
+ }
+]
